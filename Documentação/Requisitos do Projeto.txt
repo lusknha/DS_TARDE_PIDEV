@@ -3,3 +3,4 @@ REQUISITOS DO SISTEMA
 2- O sistema deverá ser intuitivo 
 3- O sistema deverá suportar vários acessos simultâneos 
 4 Utilização de I.A
+5 - O Sistema deverá possui tela de Cadastro e login.
